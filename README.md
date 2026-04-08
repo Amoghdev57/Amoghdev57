@@ -9,8 +9,8 @@
 - 🏗️ Strong experience in **ASP.NET MVC, ASP.NET Core, Web API, and Blazor**  
 - ☁️ Hands-on with **Microsoft Azure & AWS (EC2, S3, RDS)**  
 - 🔄 Experienced in **CI/CD, Azure DevOps, Git, and deployment workflows**  
-- 🧠 Strong foundation in **OOP, MVC architecture, and clean coding practices**  
-- 🤖 Using AI tools to improve productivity, debugging, and development efficiency  
+- 🧠 Strong foundation in **OOPS Concept, MVC architecture, and clean coding practices**  
+- 🤖 Using **AI tools** to improve productivity, debugging, and development efficiency  
 
 ---
 
