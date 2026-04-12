@@ -44,7 +44,7 @@
 
 ## 🌐 Connect With Me
 
-- 💼 LinkedIn: https://linkedin.com/in/AMOGH_GOSAVI  
+- 💼 LinkedIn: www.linkedin.com/in/amogh-gosavi
 - 📧 Email: amoghgosavi57@gmail.com  
 
 ---
