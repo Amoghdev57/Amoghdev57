@@ -24,7 +24,7 @@
 ### 💻 Backend
 - C#, .NET Framework 4.8, .NET Core / .NET 6+
 - ASP.NET MVC, Web API, RESTful Services, Blazor
-- ASP.NET Core *(currently learning)*
+- ASP.NET Core
 
 ### 🌐 Frontend
 - HTML5, CSS3, JavaScript
