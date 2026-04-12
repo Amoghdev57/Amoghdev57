@@ -78,17 +78,13 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Amoghdev57&show_icons=true&theme=dark&hide_border=true&count_private=true" />
-</p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amoghdev57&theme=dark&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amoghdev57&layout=compact&theme=dark&hide_border=true&count_private=true" />
-</p>
+
 
 ---
 
