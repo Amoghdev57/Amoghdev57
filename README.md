@@ -10,7 +10,8 @@
 ## 🚀 About Me
 
 - 💼 .NET Developer with **2+ years of experience** building scalable web applications
-- 🏗️ Strong experience in **ASP.NET MVC, ASP.NET Core, Web API, and Blazor**
+- 🏗️ Strong experience in **ASP.NET MVC, Web API, and Blazor**
+- 📚 Currently learning **ASP.NET Core** — actively building projects to strengthen my skills
 - ☁️ Hands-on with **Microsoft Azure & AWS (EC2, S3, RDS)**
 - 🔄 Experienced in **CI/CD, Azure DevOps, Git, and deployment workflows**
 - 🧠 Strong foundation in **OOP Concepts, MVC architecture, and clean coding practices**
@@ -22,7 +23,8 @@
 
 ### 💻 Backend
 - C#, .NET Framework 4.8, .NET Core / .NET 6+
-- ASP.NET MVC, ASP.NET Core, Web API, RESTful Services, Blazor
+- ASP.NET MVC, Web API, RESTful Services, Blazor
+- ASP.NET Core *(currently learning)*
 
 ### 🌐 Frontend
 - HTML5, CSS3, JavaScript
@@ -49,6 +51,7 @@
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white)
 ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -78,13 +81,9 @@
 
 ## 📊 GitHub Stats
 
-
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amoghdev57&theme=dark&hide_border=true" />
 </p>
-
-
 
 ---
 
