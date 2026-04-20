@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-- 💼 .NET Developer with **2+ years of experience** building scalable web applications
+- 💼 .NET Developer with **3 years of experience** building scalable web applications
 - 🏗️ Strong experience in **ASP.NET MVC, Web API, and Blazor**
 - 📚 Currently learning **ASP.NET Core** — actively building projects to strengthen my skills
 - ☁️ Hands-on with **Microsoft Azure & AWS (EC2, S3, RDS)**
