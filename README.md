@@ -2,7 +2,7 @@
 <h3 align="center">C# | .NET Developer | Cloud & DevOps Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=5C2D91&center=true&vCenter=true&width=500&lines=.NET+Developer+%7C+2%2B+Years+Experience;ASP.NET+Core+%7C+Web+API+%7C+Blazor;Azure+%7C+AWS+%7C+DevOps+Enthusiast;Building+Scalable+Cloud-Native+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=5C2D91&center=true&vCenter=true&width=500&lines=.NET+Developer+%7C+3+Years+Experience;ASP.NET+Core+%7C+Web+API+%7C+Blazor;Azure+%7C+AWS+%7C+DevOps+Enthusiast;Building+Scalable+Cloud-Native+Apps" alt="Typing SVG" />
 </p>
 
 ---
